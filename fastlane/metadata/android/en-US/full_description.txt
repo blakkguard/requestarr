@@ -1,0 +1,5 @@
+Requestarr is an Android client for your self-hosted Lidarr music library.
+
+Connect with your Lidarr server address and API key. Search for artists and albums, add them to your library, then use Interactive Search to review available releases and choose which one to send to Lidarr's download queue.
+
+Requestarr connects directly to your Lidarr server. For remote access, use an address reachable from your phone, such as one on your private VPN.

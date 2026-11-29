@@ -1,0 +1,1 @@
+Add music to Lidarr and choose releases with interactive search.
