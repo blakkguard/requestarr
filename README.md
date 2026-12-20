@@ -1,3 +1,5 @@
+This app was created with Codex under the direction of Blakkguard.
+
 # Requestarr
 
 Requestarr is an Android client for Lidarr. It supports artist and album lookup, adding music with Lidarr's monitoring options, and manually choosing a release in Interactive Search. Adding music leaves the initial automatic search off.
